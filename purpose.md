@@ -1,7 +1,7 @@
 [Home](home)  
 Next: [System requirements and installation](systemRequirements)
 
-# _Fsseudonymizer:_ Purpose of the application
+# Purpose of the application
 
 [In our work](https://epidemiology.sruc.ac.uk/projects/), we occasionally encounter situations in which we might wish to use data that identifies individual people, businesses, animals, or facilities.  It is often essential, for example, that we are able to follow events that occur on an individual premises, or to pull together information from several different sources that pertain to a particular person, animal, or location.
 

@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [Information for developers](developers) | Next: [Detailed description of pseudonymization algorithm](techDetails)
 
-# _Fsseudonymizer:_ Customizing the application
+# Customizing the application
 
 _Fsseudonyomizer_ is designed to be useful "out of the box" for most purposes, but also easily modifiable for different uses that might require more sophisticated data processing.
 

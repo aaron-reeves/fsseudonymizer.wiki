@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [The user interface](userInterface) | Next: [Information for developers](developers)
 
-# _Fsseudonymizer:_ Using the application from the command line
+# Using the application from the command line
 
 _Fsseudonymizer_ can also be run from the command line, which might be useful if one were to incorporate it as part of a batch script or other automated process.
 

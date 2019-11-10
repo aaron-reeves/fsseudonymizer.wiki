@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [Purpose of the application](purpose) | Next: [Using the program](usage)
 
-# _Fsseudonymizer:_ System requirements and installation
+# System requirements and installation
 
 ## System requirements
 

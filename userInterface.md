@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [Using the program](usage) | Next: [Using the application from the command line](commandline)
 
-# _Fsseudonymizer:_ The user interface
+# The user interface
 
 _Fsseudonymizer_ is designed to be simple to use.  The image below shows the graphical user interface.  To process a data file, simply complete the requested information:
 

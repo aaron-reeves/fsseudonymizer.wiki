@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [Using the application from the command line](commandline) | Next: [Customizing the application](customizing)
 
-# _Fsseudonymizer:_ Information for developers
+# Information for developers
 
 ## Language and platform requirements
 

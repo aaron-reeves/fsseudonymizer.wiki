@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [License](license)
 
-# _Fsseudonymizer:_ Contact information
+# Contact information
 
 To contact the developers of _Fsseudonymizer_, use one of the following approaches:
 

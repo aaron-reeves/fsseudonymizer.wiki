@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [Detailed description of pseudonymization algorithm](techDetails)) | Next: [Contact information](contacts)
 
-# _Fsseudonymizer:_ Software license
+# Software license
 
 _Fsseudonyomizer_ is released under the terms of the [GNU General Public License (GPL) version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html), as shown below.
 

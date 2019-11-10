@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [System requirements and installation](systemRequirements) | Next: [The user interface](userInterface)
 
-# _Fsseudonymizer:_ Using the program
+# Using the program
 
 This page provides an overview of the use of _Fsseudonymizer_.  [The next page](userInterface) describes the user interface itself.
 

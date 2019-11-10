@@ -1,7 +1,7 @@
 [Home](home)  
 Previous: [Customizing the application](customizing) | Next: [Software license](license)
 
-# _Fsseudonymizer:_ Detailed description of pseudonymization algorithm
+# Detailed description of pseudonymization algorithm
 
 In our work, we occasionally encounter situations in which we might wish to use data that identifies individual people, businesses, animals, or facilities.  It is often essential, for example, that we are able to follow events that occur on an individual premises, or to pull together information from several different sources that pertain to a particular person, animal, or location.
 
