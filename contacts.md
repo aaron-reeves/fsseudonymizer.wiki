@@ -1,5 +1,5 @@
-[Home](home.md)  
-Previous: [License](license.md)
+[Home](home)  
+Previous: [License](license)
 
 # _Fsseudonymizer:_ Contact information
 

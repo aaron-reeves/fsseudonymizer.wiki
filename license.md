@@ -1,5 +1,5 @@
-[Home](home.md)  
-Previous: [Detailed description of pseudonymization algorithm](techDetails.md)) | Next: [Contact information](contacts.md)
+[Home](home)  
+Previous: [Detailed description of pseudonymization algorithm](techDetails)) | Next: [Contact information](contacts)
 
 # _Fsseudonymizer:_ Software license
 

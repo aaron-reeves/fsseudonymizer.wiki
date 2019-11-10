@@ -1,2 +1,2 @@
-[Home](home.md)  
-Previous: [Customizing the application](customizing.md) | Next: [The Rules file](rules.md)
+[Home](home)  
+Previous: [Customizing the application](customizing) | Next: [The Rules file](rules)

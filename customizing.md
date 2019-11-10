@@ -1,17 +1,17 @@
-[Home](home.md)  
-Previous: [Information for developers](developers.md) | Next: [Detailed description of pseudonymization algorithm](techDetails.md)
+[Home](home)  
+Previous: [Information for developers](developers) | Next: [Detailed description of pseudonymization algorithm](techDetails)
 
 # _Fsseudonymizer:_ Customizing the application
 
 _Fsseudonyomizer_ is designed to be useful "out of the box" for most purposes, but also easily modifiable for different uses that might require more sophisticated data processing.
 
-Some options for customizing the program, such as modifying the Rules file, require no programming capability.  More complex changes will require the writing and integration of new computer code in C++: the provided [information for developers](developers.md) may be useful.
+Some options for customizing the program, such as modifying the Rules file, require no programming capability.  More complex changes will require the writing and integration of new computer code in C++: the provided [information for developers](developers) may be useful.
 
 ## Modifying the Rules file
 
 *Note that some customized editions of _Fsseudonyomizer_ may not have a user-editable Rules file: in these cases, this file is built in to the application, and cannot be directly modified without rebuilding the application.*
 
-The simplest customization requires only modification of the [Rules file](rules.md): the way in which fields are processed can be changed simply by modifying entries in the Rules file.  Options available in the Rules file are described in detail [here](rules.md).
+The simplest customization requires only modification of the [Rules file](rules): the way in which fields are processed can be changed simply by modifying entries in the Rules file.  Options available in the Rules file are described in detail [here](rules).
 
 ## Building the Rules file into the program
 

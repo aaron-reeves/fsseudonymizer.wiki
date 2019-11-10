@@ -1,5 +1,5 @@
-[Home](home.md)  
-Previous: [Purpose of the application](purpose.md) | Next: [Using the program](usage.md)
+[Home](home)  
+Previous: [Purpose of the application](purpose) | Next: [Using the program](usage)
 
 # _Fsseudonymizer:_ System requirements and installation
 
@@ -9,11 +9,11 @@ Previous: [Purpose of the application](purpose.md) | Next: [Using the program](u
 
 _Fsseudonymizer_ should work with any recent release of _Microsoft Windows_ (7, 8, or 10)*.  _Fsseudonymizer_ is available both as a 32-bit application and a 64-bit application.  Provided that you have a 64-bit version of _Microsoft Windows_, the 64-bit version of _Fsseudonymizer_ is recommended, as it is capable of handling substantially larger data files.
 
-* It is possible that users of very recent releases of *Microsoft Windows 10* or users with recent *Microsoft Surface* Pro 2-in-1 tablets may encounter problems.  Should you experience such problems, [we would like to hear from you](contacts.md).
+* It is possible that users of very recent releases of *Microsoft Windows 10* or users with recent *Microsoft Surface* Pro 2-in-1 tablets may encounter problems.  Should you experience such problems, [we would like to hear from you](contacts).
 
 ### For other operating systems
 
-Although release packages of _Fsseudonymizer_ are not available for other operating systems, the application is written using only cross-platform tools, and it should be possible to build the application for _Mac_ and _Linux_ systems.  See [notes for developers](developers.md) or [contact us](contacts.md) for more information.
+Although release packages of _Fsseudonymizer_ are not available for other operating systems, the application is written using only cross-platform tools, and it should be possible to build the application for _Mac_ and _Linux_ systems.  See [notes for developers](developers) or [contact us](contacts) for more information.
 
 ## Installation
 
@@ -23,4 +23,4 @@ Installation is straightforward.  Simply select and download an installer packag
 
 ### For other operating systems
 
-At the current time, there are no installer packages of _Fsseudonymizer_ for _Mac_ or _Linux_ systems, but it should be possible to build the application from source code.  See [notes for developers](developers.md) or [contact us](contacts.md) for more information.
+At the current time, there are no installer packages of _Fsseudonymizer_ for _Mac_ or _Linux_ systems, but it should be possible to build the application from source code.  See [notes for developers](developers) or [contact us](contacts) for more information.

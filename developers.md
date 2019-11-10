@@ -1,11 +1,11 @@
-[Home](home.md)  
-Previous: [Using the application from the command line](commandline.md) | Next: [Customizing the application](customizing.md)
+[Home](home)  
+Previous: [Using the application from the command line](commandline) | Next: [Customizing the application](customizing)
 
 # _Fsseudonymizer:_ Information for developers
 
 ## Language and platform requirements
 
-_Fsseudonymizer_ is written in C++ using the cross-platform development toolkit [Qt](https://www.qt.io/download-open-source).  _Fsseudonymizer_ is freely available as open source software, released under the terms of the [GNU General Public License (GPL) version 2](license.md).
+_Fsseudonymizer_ is written in C++ using the cross-platform development toolkit [Qt](https://www.qt.io/download-open-source).  _Fsseudonymizer_ is freely available as open source software, released under the terms of the [GNU General Public License (GPL) version 2](license).
 
 Although _Fsseudonymizer_ is currently released only for the _Microsoft Windows_ platform, it should be possible to build on any other operating system supported by Qt.
 

@@ -1,5 +1,5 @@
-[Home](home.md)  
-Previous: [Customizing the application](customizing.md) | Next: [Software license](license.md)
+[Home](home)  
+Previous: [Customizing the application](customizing) | Next: [Software license](license)
 
 # _Fsseudonymizer:_ Detailed description of pseudonymization algorithm
 
