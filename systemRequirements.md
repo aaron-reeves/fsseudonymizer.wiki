@@ -7,9 +7,9 @@ Previous: [Home](home) | Next: [Using the program](usage)
 
 ### For Microsoft Windows
 
-_Fsseudonymizer_ should work with any recent release of _Microsoft Windows_ (7, 8, or 10)*.  _Fsseudonymizer_ is available both as a 32-bit application and a 64-bit application.  Provided that you have a 64-bit version of _Microsoft Windows_, the 64-bit version of _Fsseudonymizer_ is recommended, as it is capable of handling substantially larger data files.
+_Fsseudonymizer_ should work with any recent release of _Microsoft Windows_ (7, 8, or 10).  _Fsseudonymizer_ is available both as a 32-bit application and a 64-bit application.  Provided that you have a 64-bit version of _Microsoft Windows_, the 64-bit version of _Fsseudonymizer_ is recommended, as it is capable of handling substantially larger data files.
 
-* It is possible that users of very recent releases of *Microsoft Windows 10* or users with recent *Microsoft Surface* Pro 2-in-1 tablets may encounter problems.  Should you experience such problems, [we would like to hear from you](contacts).
+It is possible that users of very recent releases of *Microsoft Windows 10* or users with recent *Microsoft Surface* Pro 2-in-1 tablets may encounter problems.  Should you experience such problems, [we would like to hear from you](contacts).
 
 ### For other operating systems
 
