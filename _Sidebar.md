@@ -1,4 +1,4 @@
-  - [Purpose of the application](purpose)
+  - [Home](home)
   - [System requirements](systemRequirements)
   - [Installation](systemRequirements#markdown-header-installation)
   - [Using the program](usage)

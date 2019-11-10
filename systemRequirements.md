@@ -1,5 +1,5 @@
 [Home](home)  
-Previous: [Purpose of the application](purpose) | Next: [Using the program](usage)
+Previous: [Home](home) | Next: [Using the program](usage)
 
 # System requirements and installation
 
