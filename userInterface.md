@@ -1,4 +1,4 @@
-[Table of contents](_tableOfContents.md)  
+[Home](home.md)  
 Previous: [Using the program](usage.md) | Next: [Using the application from the command line](commandline.md)
 
 # _Fsseudonymizer:_ The user interface

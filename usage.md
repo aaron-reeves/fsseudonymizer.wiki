@@ -1,4 +1,4 @@
-[Table of contents](_tableOfContents.md)  
+[Home](home.md)  
 Previous: [System requirements and installation](systemRequirements.md) | Next: [The user interface](userInterface.md)
 
 # _Fsseudonymizer:_ Using the program

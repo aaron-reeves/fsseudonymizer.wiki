@@ -1,4 +1,4 @@
-[Table of contents](_tableOfContents.md)  
+[Home](home.md)  
 Previous: [Information for developers](developers.md) | Next: [Detailed description of pseudonymization algorithm](techDetails.md)
 
 # _Fsseudonymizer:_ Customizing the application

@@ -1,4 +1,4 @@
-[Table of contents](_tableOfContents.md)  
+[Home](home.md)  
 Previous: [License](license.md)
 
 # _Fsseudonymizer:_ Contact information

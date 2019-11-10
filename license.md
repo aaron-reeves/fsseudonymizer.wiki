@@ -1,4 +1,4 @@
-[Table of contents](_tableOfContents.md)  
+[Home](home.md)  
 Previous: [Detailed description of pseudonymization algorithm](techDetails.md)) | Next: [Contact information](contacts.md)
 
 # _Fsseudonymizer:_ Software license
